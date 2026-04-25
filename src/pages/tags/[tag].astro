@@ -1,0 +1,34 @@
+---
+import type { MarkdownInstance } from 'astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+type Post = MarkdownInstance<{
+    title: string;
+    tags?: string[];
+}>;
+
+export async function getStaticPaths() {
+    const allPosts = Object.values(import.meta.glob<Post>('../posts/*.md', { eager: true }));
+
+    const uniqueTags: string[] = [...new Set(allPosts.map((post: any) => post.frontmatter.tags).flat())];
+
+    return uniqueTags.map((tag: string) => {
+        const filteredPosts = allPosts.filter((post: any) => post.frontmatter.tags.includes(tag));
+        return {
+            params: { tag },
+            props: { posts: filteredPosts },
+        };
+    });
+}
+
+const { tag } = Astro.params as { tag: string };
+const { posts } = Astro.props as { posts: Post[] };
+const filteredPosts = posts.filter((post) => post.frontmatter.tags?.includes(tag));
+
+---
+<BaseLayout pageTitle={tag}>
+    <p>{tag}のタグが付いた記事</p>
+    <ul>
+        {filteredPosts.map((post) => <li><a href={post.url}>{post.frontmatter.title}</a></li>)}
+    </ul>
+</BaseLayout>
