@@ -137,7 +137,7 @@ $ make gabunshitu/column13/ansi:via:avrdude
 
 ### ビルド済みファームウェアを入手
 
-[当サイト](/assets/gabunshitu_column13_ansi_via.hex)からダウンロードして、QMK Toolbox等で書き込んでください。
+<a href="/assets/gabunshitu_column13_ansi_via.hex" download="gabunshitu_column13_ansi_via.hex">当サイト</a>からダウンロードして、QMK Toolbox等で書き込んでください。
 
 ### Remapから書込
 

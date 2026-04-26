@@ -262,7 +262,7 @@ $ make gabunshitu/nakaniwa_lc:via:avrdude
 
 ### ビルド済みファームウェアを入手
 
-[当サイト](/assets/gabunshitu_nakaniwa_lc_via.hex)からダウンロードして、QMK Toolbox等で書き込んでください。
+<a href="/assets/gabunshitu_nakaniwa_lc_via.hex" download="gabunshitu_nakaniwa_lc_via.hex">当サイト</a>からダウンロードして、QMK Toolbox等で書き込んでください。
 
 ### Remapから書込
 
