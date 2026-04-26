@@ -1,13 +1,13 @@
 ---
-layout: post
+layout: ../../layouts/MarkdownPostLayout.astro
 title: 'Nakaniwaの紹介と作り方'
 author: [経験に学ぶ愚者]
 tags: ['keyboard']
-image: img/nakaniwa-b-cover.jpg
+image: assets/images/nakaniwa-b-cover.jpg
 date: '2021-10-24T10:15:55.000Z'
 draft: false
 ---
-# はじめに
+## はじめに
 
 セパレートな60%キーボードです。他の同様なキーボードと異なるところは、がっちゃんこしてくっつけても必ず間に空間があくところです。これ即ち、中庭です。
 
@@ -80,7 +80,7 @@ mac使いとしては、Magic Trackpadは最強なポインティングデバイ
 
 3U用のスタビライザは入手困難なので、2U用のスタビライザと3U用のワイヤ（[遊舎工房](https://shop.yushakobo.jp/collections/all-keyboard-parts/products/a0500st?variant=40429698678945) で購入できます）を組み合わせるのがおすすめです。
 
-![ボトム](img/nakaniwa-b-bottom.jpg)
+![ボトム](../../assets/images/nakaniwa-b-bottom.jpg)
 
 * ベース・プレート（左）
 * ベース・プレート（右）
@@ -88,7 +88,7 @@ mac使いとしては、Magic Trackpadは最強なポインティングデバイ
 * ボトム・プレート（左２、右２）
 * ボトム・プレート（右１）
 
-![トップ](img/nakaniwa-b-top.jpg)
+![トップ](../../assets/images/nakaniwa-b-top.jpg)
 
 * トップ・プレート（左１）
 * トップ・プレート（左２、右２）
@@ -99,7 +99,7 @@ mac使いとしては、Magic Trackpadは最強なポインティングデバイ
 * スイッチ・プレート（右１）
 * スイッチ・プレート（右２）
 
-![一体化](img/nakaniwa-b-center.jpg)
+![一体化](../../assets/images/nakaniwa-b-center.jpg)
 
 
 * 一体化（広）トップ・プレート
@@ -108,7 +108,7 @@ mac使いとしては、Magic Trackpadは最強なポインティングデバイ
 * 一体化（狭）トップ・プレート
 * 一体化（狭）ボトム・プレート
 
-![パーツ](img/nakaniwa-b-parts.jpg)
+![パーツ](../../assets/images/nakaniwa-b-parts.jpg)
 
 * その他諸々
 
@@ -116,16 +116,16 @@ mac使いとしては、Magic Trackpadは最強なポインティングデバイ
 
 繋がっているトッププレートとボトムプレートをニッパで切断します。
 
-![トップ](img/nakaniwa-b-cut-top-plate.jpg)
+![トップ](../../assets/images/nakaniwa-b-cut-top-plate.jpg)
 
 突起した部分をヤスリがけして平らにします。
 
-![トップ](img/nakaniwa-b-cut-top-plate2.jpg)
+![トップ](../../assets/images/nakaniwa-b-cut-top-plate2.jpg)
 
 ついでに、トッププレートにスポンジゴムを接着します。
 これが、ProMicroを押さえる役割をします。
 
-![トップ](img/nakaniwa-b-cut-top-plate3.jpg)
+![トップ](../../assets/images/nakaniwa-b-cut-top-plate3.jpg)
 
 ## ベースプレートとボトムプレートの組み立て
 
@@ -140,11 +140,11 @@ mac使いとしては、Magic Trackpadは最強なポインティングデバイ
 * それで部品を固定したら、もう片方は普通に半田付けします。
 * ダイオードとは異なり、方向は関係ありません。
 
-![ベース](img/nakaniwa-b-base-plate.jpg)
+![ベース](../../assets/images/nakaniwa-b-base-plate.jpg)
 
 続いて、コンスルーを全て差し込みます。これは位置合わせのためなので、作業途中で外れてしまってもかまいません。
 
-![ベース](img/nakaniwa-b-base-plate2.jpg)
+![ベース](../../assets/images/nakaniwa-b-base-plate2.jpg)
 
 ボトム・プレートの上にベース・プレートを重ね、以下の組み合わせで固定します。
 
@@ -158,7 +158,7 @@ mac使いとしては、Magic Trackpadは最強なポインティングデバイ
 
 当研究所では、ジュラコン（樹脂）のスペーサーを使用しています。そのため、力任せに締め込むとスペーサーの **ネジ山が破損** します。軽く抵抗があるくらいのところで止めてください。
 
-![ベース](img/nakaniwa-b-base-plate3.jpg)
+![ベース](../../assets/images/nakaniwa-b-base-plate3.jpg)
 
 ## スイッチ・プレートの組み立て
 
@@ -172,11 +172,11 @@ mac使いとしては、Magic Trackpadは最強なポインティングデバイ
 * 半田が溶けて、スイッチの足がPCB表面まで届いたら半田ごてを外して、数秒待ち、ピンセットを外します（あまり早く外すとソケットが浮き上がってしまうことがあります）。
 * 反対側の足も同様に半田付けします。
 
-![スイッチ](img/nakaniwa-b-switch-plate.jpg)
+![スイッチ](../../assets/images/nakaniwa-b-switch-plate.jpg)
 
 半田付け後はこんな感じ
 
-![スイッチ](img/nakaniwa-b-switch-plate2.jpg)
+![スイッチ](../../assets/images/nakaniwa-b-switch-plate2.jpg)
 
 ## I/Oエクスパンダ・ボードの取り付けとスイッチプレートの取り付け
 
@@ -188,7 +188,7 @@ I/Oエクスパンダ・ボードを差し込み、ジャンパを使って、�
 
 よく分からない場合は、画像を拡大して、それにならってください。
 
-![エクスパンダ](img/nakaniwa-b-comb.jpg)
+![エクスパンダ](../../assets/images/nakaniwa-b-comb.jpg)
 
 このとき、ProMicroも差し込んでください。
 
@@ -200,7 +200,7 @@ I/Oエクスパンダ・ボードを差し込み、ジャンパを使って、�
 
 配置上の問題で通常の向きとは逆になっているので注意してください。
 
-![スタビライザ](img/nakaniwa-b-comb2.jpg)
+![スタビライザ](../../assets/images/nakaniwa-b-comb2.jpg)
 
 #### 注意
 
@@ -214,13 +214,13 @@ I/Oエクスパンダ・ボードを差し込み、ジャンパを使って、�
 
 右下部分は、黄色と赤のプレートがあるので、お好みの方を使用してください。
 
-![トップ](img/nakaniwa-b-comb3.jpg)
+![トップ](../../assets/images/nakaniwa-b-comb3.jpg)
 
 ## トッププレートの取り付け
 
 ProMicroとI/Oエクスパンダ・ボード隠すようにトッププレート（２）をM2 4mmのネジで固定します。
 
-![トップ](img/nakaniwa-b-comb4.jpg)
+![トップ](../../assets/images/nakaniwa-b-comb4.jpg)
 
 ## スプリット型
 
@@ -228,7 +228,7 @@ ProMicroとI/Oエクスパンダ・ボード隠すようにトッププレート
 
 その内側は、moduloではINT信号だけなので、繋がなくてもかまいません（現時点ではINTは使用していないので）。
 
-![スプリット型](img/nakaniwa-b-separates.jpg)
+![スプリット型](../../assets/images/nakaniwa-b-separates.jpg)
 
 ## 一体型（狭いバージョン）
 
@@ -236,7 +236,7 @@ ProMicroとI/Oエクスパンダ・ボード隠すようにトッププレート
 
 その後、 内側端にある端子をジャンパで繋ぎます（６カ所）。これにより、ケーブルを介さず、直接VCC, SDA, SCL,INT, GND信号が繋がります。
 
-![ベース](img/nakaniwa-b-back2.jpg)
+![ベース](../../assets/images/nakaniwa-b-back2.jpg)
 
 ## 一体型（広いバージョン）
 
@@ -244,7 +244,7 @@ ProMicroとI/Oエクスパンダ・ボード隠すようにトッププレート
 
 その後、 内側端にある端子をジャンパで繋ぎます（６×２カ所）。これにより、ケーブルを介さず、直接VCC, SDA, SCL,INT, GND信号が繋がります。
 
-![ベース](img/nakaniwa-b-back3.jpg)
+![ベース](../../assets/images/nakaniwa-b-back3.jpg)
 
 ## ファームウェアの書込
 

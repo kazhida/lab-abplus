@@ -1,9 +1,9 @@
 ---
-layout: post
+layout: ../../layouts/MarkdownPostLayout.astro
 title: 'Column13のご紹介'
 author: [経験に学ぶ愚者]
 tags: ['keyboard']
-image: img/column13-cover.jpg
+image: assets/images/column13-cover.jpg
 date: '2021-02-19T19:11:55.000Z'
 draft: false
 ---
@@ -36,31 +36,31 @@ draft: false
 
 これは、英語配列風なやつで、minila Airの交換用キーキャップ（ダブルショット）を使ってます。
 
-![ansi](img/column13-ansi.jpg)
+![ansi](../../assets/images/column13-ansi.jpg)
 
 ### iso
 
 これは、Majestouchの交換用キーキャップ（日本語配列）を使ってます。
 
-![iso](img/column13-iso.jpg)
+![iso](../../assets/images/column13-iso.jpg)
 
 少し前まで、日本語配列のダブルショットがあったんですが、もう売ってないですね。日本語配列にしようとするといまいちキーキャップの選択肢が少なくて、この配列のやつはいまいちかなと思っています。
 
 日本語配列にこだわらないのであれば、[TEX ADA](https://talpkeyboard.net/items/5cca5ec55845c81ebb7f2b6a)に[ADD-ON](https://talpkeyboard.net/items/5ecdd006bd217813b275eb69)を加えるといい感じになります。
 
-![iso2](img/column13-iso2.jpg)
+![iso2](../../assets/images/column13-iso2.jpg)
 
 ### ortho
 
 ortholinerな40%キーボードといえばplanckなわけですが、このキーボードは13列と1列多いので、ぐっと使い勝手がよくなります（これで、40%と呼べるのかは置いておく）。
 
-![oltho](img/column13-ortho.jpg)
+![oltho](../../assets/images/column13-ortho.jpg)
 
 ## 拡張性
 
 moduloアーキテクチャなので、ケーブルつないでファームウェアをそれに対応させると、こんな感じに拡張できます。
 
-![拡張性](img/column13-combi.jpg)
+![拡張性](../../assets/images/column13-combi.jpg)
 
 見えにくいですが、上にファンクションキーと数字キーの２行分のキーボード、右にテンキーパッドがつなげてあって、これで一体のキーボードとして動作します（普段は、邪魔だからつなげてないけど、紹介用につなげてみました）。
 

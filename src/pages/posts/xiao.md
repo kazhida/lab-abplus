@@ -1,9 +1,9 @@
 ---
-layout: post
+layout: ../../layouts/MarkdownPostLayout.astro
 title: 'Seeeduino XIAO'
 author: [経験に学ぶ愚者]
 tags: ['keyboard']
-image: img/xiao-cover.png
+image: assets/images/xiao-cover.png
 date: '2020-12-29T20:11:55.000Z'
 draft: false
 ---

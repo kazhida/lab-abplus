@@ -1,9 +1,9 @@
 ---
-layout: post
+layout: ../../layouts/MarkdownPostLayout.astro
 title: 'moduloアーキテクチャ'
 author: [経験に学ぶ愚者]
 tags: ['keyboard','modulo']
-image: img/modulo-cover.png
+image: assets/images/modulo-cover.png
 date: '2020-12-29T18:11:55.000Z'
 draft: false
 ---

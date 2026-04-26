@@ -1,15 +1,15 @@
 ---
-layout: post
+layout: ../../layouts/MarkdownPostLayout.astro
 title: 'ミニ丸にカーソル・スティック・ユニットを追加してみた'
 author: [経験に学ぶ愚者]
 tags: ['keyboard','modulo']
-image: img/minimaru_cursors.jpg
+image: assets/images/minimaru_cursors.jpg
 date: '2021-05-14T17:11:55.000Z'
 draft: false
 ---
 ミニ丸は、16点までのスイッチ入力を利用できるので、 [5方向スイッチ](https://www.aitendo.com/product/17191) を2個と普通のキースイッチ（kailh choc限定）を4つ持ったユニットを作ってみました。
 
-![こんな感じ](img/minimaru_cursors_01.jpeg)
+![こんな感じ](../../assets/images/minimaru_cursors_01.jpeg)
 
 使用用途としては、CAD（EasyEDA）を使うときに、カーソルキーでパンニングするのですが、ノートパソコンのカーソルキーってだいたい小さくて扱いづらいんで、左手でカーソル移動（パンニング）とコピペ、アンドゥができるといいなと思って、こんな感じで作りました。
 

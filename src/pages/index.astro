@@ -1,7 +1,48 @@
 ---
+import type { MarkdownInstance } from 'astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
-const pageTitle = 'ホームページ';
+import BlogItem from '../components/BlogItem.astro';
+import logo from '../assets/images/abplus-logo.png';
+
+type Post = MarkdownInstance<{
+	title: string;
+	date: string;
+	image: string;
+	tags: string[];
+}>;
+
+const allPosts = Object.values(import.meta.glob<Post>('./posts/*.md', { eager: true }));
+const sortedPosts = allPosts.sort(
+	(a, b) => new Date(b.frontmatter.date).getTime() - new Date(a.frontmatter.date).getTime(),
+);
+
+const pageTitle = 'ABplus研究所にようこそ';
 ---
 <BaseLayout pageTitle={pageTitle}>
-	<h2>私の素晴らしいブログのサブタイトル</h2>
+	<div class="hero">
+		<img src={logo.src} alt="ロゴ" width="320" height="120" />
+		<p id="abplus-restart">有限会社エイビープラスは精算されました。<br/>今後は個人事業主のABplus研究所としてリスタートします。</p>
+	</div>
+
+	<section aria-labelledby="posts-heading">
+		<h2 id="posts-heading">記事一覧</h2>
+		<ul class="post-list">
+			{sortedPosts.map((post) => (
+				<BlogItem
+					url={post.url}
+					title={post.frontmatter.title}
+					date={post.frontmatter.date}
+					image={post.frontmatter.image}
+					tags={post.frontmatter.tags}
+				/>
+			))}
+		</ul>
+	</section>
 </BaseLayout>
+
+<style>
+	.post-list {
+		margin: 0;
+		padding: 0;
+	}
+</style>

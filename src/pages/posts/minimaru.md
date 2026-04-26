@@ -1,9 +1,9 @@
 ---
-layout: post
+layout: ../../layouts/MarkdownPostLayout.astro
 title: 'ミニ丸のご紹介'
 author: [経験に学ぶ愚者]
 tags: ['keyboard','modulo']
-image: img/minimaru-cover.jpg
+image: assets/images/minimaru-cover.jpg
 date: '2021-03-30T17:11:55.000Z'
 draft: false
 ---
@@ -13,11 +13,11 @@ moduloアーキテクチャのミニマル実装とはどんなものかと考�
 
 こんな感じですね。
 
-![minimaru](img/minimaru_01.jpg)
+![minimaru](../../assets/images/minimaru_01.jpg)
 
 中身はこう。
 
-![minimaru inside](img/minimaru_02.jpg)
+![minimaru inside](../../assets/images/minimaru_02.jpg)
 
 I/Oエクスパンダとしてmcp23017が1個と、100nFのパスコン、TRRSジャックを都合4つ（内、2個に1μFのパスコン）で構成されています *（諸般の事情によりmcp23017からPCA9555に変更されました）* 。
 
@@ -27,13 +27,13 @@ I/Oエクスパンダとしてmcp23017が1個と、100nFのパスコン、TRRS�
 
 moduloアーキテクチャに従っているので、TRRSケーブルでつないで拡張することができます。
 
-![minimaru x 3](img/minimaru_03.jpg)
+![minimaru x 3](../../assets/images/minimaru_03.jpg)
 
 ただ、これじゃ使いにくいですね。あきらかに。
 
 ということで、ケーブル無しで直結しちゃいましょう。
 
-![minimaru3](img/minimaru_04.jpg)
+![minimaru3](../../assets/images/minimaru_04.jpg)
 
 よくある40%キーボードのできあがり。
 
@@ -45,9 +45,9 @@ moduloアーキテクチャに従っているので、TRRSケーブルでつな�
 
 キーボードとして考えると実用性の面で疑問があるので、ガジェットと称します。用途より先に、「できるかな」「できそうだな」「こんな感じでいけるね」という流れで作っちゃいました。。
 
-![minimaru plates](img/minimaru_05.jpg)
+![minimaru plates](../../assets/images/minimaru_05.jpg)
 
-![minimaru joint](img/minimaru_07.jpg)
+![minimaru joint](../../assets/images/minimaru_07.jpg)
 
 
 ## Minimaruの構成

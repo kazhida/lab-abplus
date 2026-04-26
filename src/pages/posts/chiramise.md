@@ -1,9 +1,9 @@
 ---
-layout: post
+layout: ../../layouts/MarkdownPostLayout.astro
 title: 'チラ見せ'
 author: [経験に学ぶ愚者]
 tags: ['keyboard']
-image: img/chiramise-cover.jpg
+image: assets/images/chiramise-cover.jpg
 date: '2020-12-29T19:11:55.000Z'
 draft: false
 ---

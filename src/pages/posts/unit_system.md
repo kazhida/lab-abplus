@@ -1,24 +1,24 @@
 ---
-layout: post
+layout: ../../layouts/MarkdownPostLayout.astro
 title: 'TakeItEZ とユニット・システムのご紹介'
 author: [経験に学ぶ愚者]
 tags: ['keyboard','modulo']
-image: img/unuit_system-cover.jpg
+image: assets/images/unuit_system-cover.jpg
 date: '2021-05-20T17:11:55.000Z'
 draft: false
 ---
 以前、チラ見せで紹介したTakeItEZですが、その構造を通じて、当研究所でキーボードを開発する際に使用している仕組みを紹介しようと思います。
 
-![二層構造](img/unit_system_01.jpg)
+![二層構造](../../assets/images/unit_system_01.jpg)
 
 ミニ丸もColumn13もそうですが、当研究所のキーボードは、このように二層構造になっています。
 
-![ベースプレート](img/unit_system_02.jpg)
+![ベースプレート](../../assets/images/unit_system_02.jpg)
 
 
 ベースになるプレートには、やたらめったら穴が空いています。これに、
 
-![ユニットプレート](img/unit_system_03.jpg)
+![ユニットプレート](../../assets/images/unit_system_03.jpg)
 
 こういったユニット・プレートを差し込んでキーボードを構成します。いろんなタイプのユニットをあらかじめ用意してあるので、思いついたレイアウトをそれらの組み合わせで埋めて、ベース・プレートを設計します。
 
@@ -39,7 +39,7 @@ draft: false
 ### ユニットの再利用
 普通のキーボードは1枚のPCBに実装するので、ベース・プレートを製作するのと大差ない（詰まるところ大きさで決まるので同じ値段）のですが、あらかじめキースイッチを搭載した状態のユニット・プレートを再利用するので、その工数が削減できて、圧倒的に作り直しが楽です。コンスルーなので、着脱可能ですしね。
 
-![作りかけ](img/unit_system_04.jpg)
+![作りかけ](../../assets/images/unit_system_04.jpg)
 
 I/Oエクスパンダもユニット化してあるので、当然、再利用可能です。
 

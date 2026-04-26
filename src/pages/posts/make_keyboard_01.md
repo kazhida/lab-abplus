@@ -1,9 +1,9 @@
 ---
-layout: post
+layout: ../../layouts/MarkdownPostLayout.astro
 title: 'キーボードの作り方（基本）'
 author: [経験に学ぶ愚者]
 tags: ['keyboard']
-image: img/kb01-cover.jpg
+image: assets/images/kb01-cover.jpg
 date: '2020-12-28T15:11:55.000Z'
 draft: false
 excerpt: キットを買ってきて作る方法

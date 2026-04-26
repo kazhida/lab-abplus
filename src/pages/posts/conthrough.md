@@ -1,9 +1,9 @@
 ---
-layout: post
+layout: ../../layouts/MarkdownPostLayout.astro
 title: 'コンスルーⓇ（スプリング・ピンヘッダ）'
 author: [経験に学ぶ愚者]
 tags: ['keyboard']
-image: img/conthrough-cover.png
+image: assets/images/conthrough-cover.png
 date: '2020-12-29T19:11:55.000Z'
 draft: false
 ---

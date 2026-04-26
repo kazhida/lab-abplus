@@ -1,15 +1,18 @@
 ---
-import Social from '../components/Social.astro';
----
+
+import Navigation from "./Navigation.astro";
+import Menu from "./Menu.astro";---
 <style>
     footer {
+        background-color: #dc2626;
         display: flex;
         gap: 1rem;
         margin-top: 2rem;
     }
 </style>
 <footer>
-    <Social platform="twitter" username="astrodotbuild" />
-    <Social platform="github" username="withastro" />
-    <Social platform="youtube" username="astrodotbuild" />
+    <nav>
+        <Menu />
+        <Navigation />
+    </nav>
 </footer>

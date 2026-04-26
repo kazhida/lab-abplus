@@ -1,9 +1,9 @@
 ---
-layout: post
+layout: ../../layouts/MarkdownPostLayout.astro
 title: 'Keyberon'
 author: [経験に学ぶ愚者]
 tags: ['keyboard']
-image: img/keyberon-cover.png
+image: assets/images/keyberon-cover.png
 date: '2020-12-28T17:11:55.000Z'
 draft: false
 ---

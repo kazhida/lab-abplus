@@ -1,9 +1,9 @@
 ---
-layout: post
+layout: ../../layouts/MarkdownPostLayout.astro
 title: 'キーボードの作り方（応用）'
 author: [経験に学ぶ愚者]
 tags: ['keyboard','modulo']
-image: img/kb02-cover.png
+image: assets/images/kb02-cover.png
 date: '2020-12-28T16:51:55.000Z'
 draft: false
 excerpt: 自分で設計する方法

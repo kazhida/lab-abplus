@@ -1,10 +1,13 @@
 ---
 import type { MarkdownInstance } from 'astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import BlogItem from '../../components/BlogItem.astro';
 
 type Post = MarkdownInstance<{
     title: string;
-    tags?: string[];
+    date: string;
+    image: string;
+    tags: string[];
 }>;
 
 export async function getStaticPaths() {
@@ -28,7 +31,22 @@ const filteredPosts = posts.filter((post) => post.frontmatter.tags?.includes(tag
 ---
 <BaseLayout pageTitle={tag}>
     <p>{tag}のタグが付いた記事</p>
-    <ul>
-        {filteredPosts.map((post) => <li><a href={post.url}>{post.frontmatter.title}</a></li>)}
+    <ul class="post-list">
+        {filteredPosts.map((post) => (
+            <BlogItem
+                url={post.url}
+                title={post.frontmatter.title}
+                date={post.frontmatter.date}
+                image={post.frontmatter.image}
+                tags={post.frontmatter.tags}
+            />
+        ))}
     </ul>
 </BaseLayout>
+
+<style>
+    .post-list {
+        margin: 0;
+        padding: 0;
+    }
+</style>

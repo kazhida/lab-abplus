@@ -1,9 +1,9 @@
 ---
-layout: post
+layout: ../../layouts/MarkdownPostLayout.astro
 title: 'moduloアーキテクチャでのINTの取扱いとLED拡張'
 author: [経験に学ぶ愚者]
 tags: ['keyboard','modulo']
-image: img/modulo-ext-cover.png
+image: assets/images/modulo-ext-cover.png
 date: '2021-05-06T17:11:55.000Z'
 draft: false
 ---
@@ -31,7 +31,7 @@ moduloアーキテクチャでは、INT信号だけのためにTRRSケーブル�
 
 当然、moduloアーキテクチャに適合しなくなってしまうので、この機能については、ジャンパ・ピンで信号を繋げたときだけ利用できるオプト・インとしています。
 
-![光る](img/modulo-ext_01.jpg)
+![光る](../../assets/images/modulo-ext_01.jpg)
 
 ペンダント→ケーブル→1台目→ケーブル→2台目 という繋ぎ方でもちゃんと光りますね。
 

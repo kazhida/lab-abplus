@@ -1,9 +1,9 @@
 ---
-layout: post
+layout: ../../layouts/MarkdownPostLayout.astro
 title: 'EasyEDA'
 author: [経験に学ぶ愚者]
 tags: ['keyboard']
-image: img/easy-eda-cover.png
+image: assets/images/easy-eda-cover.png
 date: '2020-12-29T20:15:55.000Z'
 draft: false
 ---

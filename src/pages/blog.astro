@@ -1,10 +1,13 @@
 ---
 import type { MarkdownInstance } from 'astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import BlogPost from '../components/BlogPost.astro';
+import BlogItem from '../components/BlogItem.astro';
 
 type Post = MarkdownInstance<{
     title: string;
+    date: string;
+    image: string;
+    tags: string[];
 }>;
 
 const allPosts = Object.values(import.meta.glob<Post>('./posts/*.md', { eager: true }));
@@ -14,6 +17,14 @@ const pageTitle = "私のAstro学習ブログ";
 <BaseLayout title="{pageTitle}">
     <p>ここには、私がAstroを学んでいく旅の様子を投稿します。</p>
     <ul>
-        {allPosts.map((post) => <BlogPost url={post.url} title={post.frontmatter.title} />)}
+        {allPosts.map((post) => (
+            <BlogItem
+                url={post.url}
+                title={post.frontmatter.title}
+                date={post.frontmatter.date}
+                image={post.frontmatter.image}
+                tags={post.frontmatter.tags}
+            />
+        ))}
     </ul>
 </BaseLayout>

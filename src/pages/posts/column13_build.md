@@ -1,9 +1,9 @@
 ---
-layout: post
+layout: ../../layouts/MarkdownPostLayout.astro
 title: 'Column13の作り方'
 author: [経験に学ぶ愚者]
 tags: ['keyboard']
-image: img/column13_b-cover.jpg
+image: assets/images/column13_b-cover.jpg
 date: '2021-10-23T19:11:55.000Z'
 draft: false
 ---
@@ -45,7 +45,7 @@ draft: false
 | スタビライザ | 1組 | Costar 2U |
 | ゴム足 | 4個 | ボトム・プレートに貼り付けます |
 
-![部品](img/column13_b-parts.jpg)
+![部品](../../assets/images/column13_b-parts.jpg)
 
 上記以外に必要なもの
 
@@ -67,13 +67,13 @@ draft: false
 * それで部品を固定したら、もう片方は普通に半田付けします。
 * ダイオードとは異なり、方向は関係ありません。
 
-![半田付け後](img/column13_b-handa.jpg)
+![半田付け後](../../assets/images/column13_b-handa.jpg)
 
 続いて、コンスルーを全て差し込みます。これは位置合わせのためなので、作業途中で外れてしまってもかまいません。
 
 ボトム・プレートの上にベース・プレートを重ね、M2 6mmでスペーサを固定します。
 
-![ボトム・プレートを固定](img/column13_b-base-bottom.jpg)
+![ボトム・プレートを固定](../../assets/images/column13_b-base-bottom.jpg)
 
 #### 注意
 
@@ -117,7 +117,7 @@ RGBLEDについては、自分もうまくないので、各自うまい方法�
 
 本キットでは、トップ・プレートとスイッチ・プレートは固定しないので、四隅のキーをはじめに挿して、それから1つずつキースイッチを挿していく方法と、先にトップ・プレートにスイッチを填め込んでから、一気にスイッチ・プレートに挿す方法がありますが、自分は一気に挿す方法が好みです。
 
-![スイッチ・プレートの裏側](img/column13_b-switches.jpg)
+![スイッチ・プレートの裏側](../../assets/images/column13_b-switches.jpg)
 
 キースイッチを挿し終わったら、お好きなキーキャップを付けてハードウェア的には完成です。
 

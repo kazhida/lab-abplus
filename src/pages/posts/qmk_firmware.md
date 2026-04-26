@@ -1,9 +1,9 @@
 ---
-layout: post
+layout: ../../layouts/MarkdownPostLayout.astro
 title: 'QMK firmware'
 author: [経験に学ぶ愚者]
 tags: ['keyboard']
-image: img/qmk-cover.png
+image: assets/images/qmk-cover.png
 date: '2020-12-29T19:15:55.000Z'
 draft: false
 ---

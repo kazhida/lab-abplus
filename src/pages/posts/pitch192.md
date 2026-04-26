@@ -1,9 +1,9 @@
 ---
-layout: post
+layout: ../../layouts/MarkdownPostLayout.astro
 title: '19.2mmピッチの勧め'
 author: [経験に学ぶ愚者]
 tags: ['keyboard']
-image: img/pitch_192.jpg
+image: assets/images/pitch_192.jpg
 date: '2021-03-21T17:11:55.000Z'
 draft: false
 ---

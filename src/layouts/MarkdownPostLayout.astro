@@ -1,35 +1,105 @@
 ---
 import BaseLayout from './BaseLayout.astro';
+
+const imageModules = import.meta.glob('../assets/images/*', {
+    eager: true,
+    import: 'default',
+});
+
 const { frontmatter } = Astro.props;
+const publishedAt = frontmatter.pubDate ?? frontmatter.date;
+const description = frontmatter.description ?? frontmatter.excerpt;
+const author = Array.isArray(frontmatter.author)
+    ? frontmatter.author.join(', ')
+    : frontmatter.author;
+const image = frontmatter.image;
+const resolvedImage = typeof image === 'string'
+    ? imageModules[`../${image}`]
+    : image;
+const imageSrc = typeof resolvedImage === 'string'
+    ? resolvedImage
+    : resolvedImage?.src ?? resolvedImage?.url;
+const imageAlt = typeof image === 'string' ? frontmatter.title : image?.alt ?? frontmatter.title;
 ---
 <BaseLayout pageTitle={frontmatter.title}>
-    <p>{frontmatter.pubDate.toString().slice(0,10)}</p>
-    <p><em>{frontmatter.description}</em></p>
-    <p>著者: {frontmatter.author}</p>
-    <img src={frontmatter.image.url} width="300" alt={frontmatter.image.alt} />
+    {imageSrc && <img class="post-hero-image" src={imageSrc} width="960" alt={imageAlt} />}
+    {publishedAt && <p>{new Date(publishedAt).toISOString().slice(0, 10)}</p>}
+    {description && <p><em>{description}</em></p>}
+    {author && <p>著者: {author}</p>}
     <div class="tags">
         {frontmatter.tags.map((tag: string) => (
                 <p class="tag"><a href={`/tags/${tag}`}>{tag}</a></p>
         ))}
     </div>
-    <slot />
+    <article class="post-body">
+        <slot />
+    </article>
 </BaseLayout>
 <style>
     a {
         color: #00539F;
     }
 
+    .post-body {
+        font-size: 1.05rem;
+    }
+
+    .post-hero-image {
+        display: block;
+        width: 100%;
+        max-width: 1024px;
+        height: auto;
+        margin-bottom: 1.5rem;
+    }
+
+    .post-body :global(h2) {
+        font-size: 1.75rem;
+        margin-top: 2rem;
+        margin-bottom: 0.75rem;
+    }
+
+    .post-body :global(h3) {
+        font-size: 1.35rem;
+        margin-top: 1.5rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .post-body :global(p),
+    .post-body :global(li) {
+        font-size: 1.05rem;
+    }
+
+    .post-body :global(p),
+    .post-body :global(ul),
+    .post-body :global(ol) {
+        margin-bottom: 1rem;
+    }
+
+    .post-body :global(img) {
+        display: block;
+        width: 100%;
+        max-width: 1024px;
+        height: auto;
+    }
+
     .tags {
         display: flex;
         flex-wrap: wrap;
+        gap: 0.35rem;
     }
 
     .tag {
-        margin: 0.25em;
-        border: dotted 1px #a1a1a1;
-        border-radius: .5em;
-        padding: .5em 1em;
-        font-size: 1.15em;
-        background-color: #F8FCFD;
+        background-color: #f8fcfd;
+        border: 1px dotted #a1a1a1;
+        border-radius: 999px;
+        color: #6b7280;
+        font-size: 0.575em;
+        margin: 0;
+        padding: 0.2rem 0.5rem;
+    }
+
+    .tag a {
+        color: inherit;
+        text-decoration: none;
     }
 </style>
