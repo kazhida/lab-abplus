@@ -1,46 +1,86 @@
-# Astro Starter Kit: Basics
+# ABplus研究所
+
+Astro で構築した ABplus研究所のサイトです。  
+トップページ、ブログ記事一覧、タグ一覧、タグ別一覧、個人情報保護方針ページを含みます。
+
+## 動作環境
+
+- Node.js `>= 22.12.0`
+- npm
+
+## セットアップ
 
 ```sh
-npm create astro@latest -- --template basics
+npm install
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## 開発コマンド
 
-## 🚀 Project Structure
+```sh
+npm run dev
+```
 
-Inside of your Astro project, you'll see the following folders and files:
+ローカル開発サーバーを `http://localhost:4321` で起動します。
+
+```sh
+npm run build
+```
+
+本番用の静的ファイルを `dist/` に出力します。
+
+```sh
+npm run preview
+```
+
+ビルド済みサイトをローカルで確認します。
+
+## 主な構成
 
 ```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
+src/
+├── assets/images/          画像アセット
+├── components/            共通 UI
+│   └── BlogItem.astro     記事一覧カード
+├── layouts/
+│   ├── BaseLayout.astro
+│   └── MarkdownPostLayout.astro
+└── pages/
+    ├── index.astro        トップページ
+    ├── blog.astro         記事一覧
+    ├── privacy.astro      個人情報保護方針
+    ├── posts/*.md         ブログ記事
+    └── tags/              タグ一覧・タグ別一覧
 ```
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+## 記事の追加
 
-## 🧞 Commands
+記事は `src/pages/posts/*.md` に Markdown で追加します。  
+各記事は `MarkdownPostLayout.astro` を使う前提です。
 
-All commands are run from the root of the project, from a terminal:
+### frontmatter 例
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+```md
+---
+layout: ../../layouts/MarkdownPostLayout.astro
+title: '記事タイトル'
+author: [経験に学ぶ愚者]
+tags: ['keyboard', 'modulo']
+image: assets/images/example-cover.jpg
+date: '2026-04-26T00:00:00.000Z'
+draft: false
+excerpt: 記事の概要
+---
+```
 
-## 👀 Want to learn more?
+### frontmatter の注意
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+- `image` は `assets/images/...` 形式で指定します
+- 画像ファイル本体は `src/assets/images/` に配置します
+- `tags` は配列で指定します
+- `date` は ISO 8601 形式の文字列を想定しています
+
+## 補足
+
+- 記事ページ先頭には frontmatter の `image` を表示します
+- 記事一覧カードではカバー画像、タイトル、タグ、日付を表示します
+- タグは `/tags/[tag]/` へリンクします
