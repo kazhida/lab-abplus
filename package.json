@@ -8,6 +8,8 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
+    "deploy": "npm run build && npx -y firebase-tools@latest deploy --only hosting",
+    "deploy:preview": "npm run build && npx -y firebase-tools@latest hosting:channel:deploy preview",
     "preview": "astro preview",
     "astro": "astro"
   },
