@@ -1,9 +1,9 @@
 ---
 layout: ../../layouts/MarkdownPostLayout.astro
-title: '名刺＋'
+title: '名刺＋ というアプリを作ってます'
 author: [経験に学ぶ愚者]
 tags: ['app']
-image: assets/images/chiramise-cover.jpg
+image: assets/images/MeishiPlus.png
 date: '2026-06-12T19:11:55.000Z'
 draft: false
 ---
@@ -179,3 +179,25 @@ PDF 作成が完了すると、作成されたファイルパスが画面に表�
 - 通信環境を確認してください。
 - 購入画面でキャンセルしていないか確認してください。
 - しばらく時間を置いてから再度試してください。
+
+## お問い合わせ
+
+不具合の報告やご質問がある場合は、以下のフォームからお問い合わせください。
+
+<form action="https://ssgform.com/s/W0W6bNNBJHsc" method="post">
+  <p>
+    <label for="name">お名前</label><br />
+    <input id="name" type="text" name="name" style="width: 100%; max-width: 640px;" required />
+  </p>
+  <p>
+    <label for="email">メールアドレス</label><br />
+    <input id="email" type="email" name="email" style="width: 100%; max-width: 640px;" required />
+  </p>
+  <p>
+    <label for="message">お問い合わせ内容</label><br />
+    <textarea id="message" name="message" rows="6" style="width: 100%; max-width: 640px;" required></textarea>
+  </p>
+  <p>
+    <button type="submit">送信する</button>
+  </p>
+</form>
